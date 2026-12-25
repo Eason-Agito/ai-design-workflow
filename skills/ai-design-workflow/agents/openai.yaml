@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 设计工作流"
+  short_description: "从组件库搭建到页面验收，对比设计师改稿并在后续设计中沿用习惯"
+  default_prompt: "使用 $ai-design-workflow，先读项目偏好和组件库，再按本次需求设计、验收或学习我的手动调整。"
